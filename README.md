@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# تحلیل داده آگهی‌های استخدامی جاب‌ویژن — بازنویسی کامل (v2)
+# تحلیل داده آگهی‌های استخدامی جاب‌ویژن  
 
 پروژهٔ تحلیل بازار کار ایران بر پایهٔ آگهی‌های استخدامی پلتفرم **جاب‌ویژن** (Hugging Face: [JobVision_Jobposts_Dataset](https://huggingface.co/datasets/JobVision/JobVision_Jobposts_Dataset)).
 
