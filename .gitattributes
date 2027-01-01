@@ -1,3 +1,1 @@
-# نوتبوک‌ها بدون تبدیل خط‌پایان ذخیره می‌شوند تا گیت فقط تغییرات واقعی محتوا را نشان دهد
-# (ابزارهای ویندوز خط‌پایان CRLF می‌نویسند و تبدیل خودکار، همهٔ خطوط را «تغییر یافته» جلوه می‌دهد)
-*.ipynb -text whitespace=cr-at-eol
+*.ipynb diff=jupyternotebook merge=jupyternotebook -text whitespace=cr-at-eol
